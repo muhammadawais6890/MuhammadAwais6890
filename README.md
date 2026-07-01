@@ -26,9 +26,7 @@ Introduction to Cybersecurity Awareness (HIPLIFE).
 
 Decode the Digital Footprints.  
 
-📫 Get in touch:
-
-LinkedIn: linkedin.com/in/muhammad-awais-8b9665364.  
+📫 Get in touch: 
 
 Email: muhammadawais6890@gmail.com.  
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=MuhammadAwais6890&show_icons=true)
