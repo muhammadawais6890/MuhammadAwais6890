@@ -20,7 +20,7 @@ AI/ML: Machine Learning, Deep Learning, Deepfake Voice Detection, Face Spoofing 
 
 Generative AI & Deep Learning Bootcamp by SBTech.  
 
-3-Day Website Penetration Testing Bootcamp.  
+3-Day Web Penetration Testing Bootcamp.  
 
 Introduction to Cybersecurity Awareness (HIPLIFE).  
 
